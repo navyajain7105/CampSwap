@@ -1,0 +1,27 @@
+{
+  "short_name": "CampSwap",
+  "name": "CampSwap — Campus Peer Rental Marketplace",
+  "description": "Hyper-local peer-to-peer student rental marketplace for university campuses in India.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#faf8ff",
+  "theme_color": "#00685f",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "en-IN",
+  "categories": ["shopping", "education", "lifestyle"]
+}
